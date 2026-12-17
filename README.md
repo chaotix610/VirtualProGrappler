@@ -8,7 +8,7 @@
 
 Virtual Pro Grappler is an open-source professional wrestling game and engine inspired by the AKI-era N64 wrestling games: WWF No Mercy, Virtual Pro Wrestling 2, WCW/nWo Revenge, and related titles.
 
-Current development of this project is at ![](https://github.com/chaotix610/VirtualProGrappler-V2)
+Current development of this project is at ![https://github.com/chaotix610/VirtualProGrappler-V2](https://github.com/chaotix610/VirtualProGrappler-V2)
 
 The project is currently in an early engine and tooling phase. The focus right now is building the data model, UI flow, arena rendering pipeline, and control mapping foundation before full match gameplay comes online.
 
